@@ -1,0 +1,80 @@
+<div class="order-success-container">
+  <div class="text-center mb-4">
+    <img src="/image/gklogo.png" class="logo" alt="Logo" height="60" />
+    <h2 class="mt-3 text-success">Đặt hàng thành công!</h2>
+    <p>Cảm ơn bạn đã mua hàng tại <b>GK Book</b>.</p>
+  </div>
+
+  <div class="card mx-auto my-4 shadow-sm order-info-card" style="max-width:600px">
+    <div class="card-body">
+      <!-- Nếu thiếu thông tin -->
+      <ng-container *ngIf="missingInfo; else orderDetail">
+        <h5>Nhập thông tin khách hàng để hoàn tất xác nhận!</h5>
+        <form (ngSubmit)="submitInfo()">
+          <div class="mb-2">
+            <label>Họ và tên</label>
+            <input [(ngModel)]="fullname" name="fullname" required class="form-control" />
+          </div>
+          <div class="mb-2">
+            <label>Điện thoại</label>
+            <input [(ngModel)]="phone" name="phone" required class="form-control" />
+          </div>
+          <div class="mb-2">
+            <label>Email</label>
+            <input [(ngModel)]="email" name="email" required class="form-control" />
+          </div>
+          <div class="mb-2">
+            <label>Địa chỉ</label>
+            <input [(ngModel)]="address" name="address" required class="form-control" />
+          </div>
+          <button class="btn btn-success mt-2" type="submit">Lưu thông tin</button>
+        </form>
+      </ng-container>
+
+      <!-- Hiển thị chi tiết đơn hàng -->
+      <ng-template #orderDetail>
+        <h5>Mã đơn hàng: <span class="text-primary">#{{ order?.id }}</span></h5>
+        <div>Ngày đặt: <b>{{ order?.createdAt | date:'dd/MM/yyyy, HH:mm' }}</b></div>
+        <div>Tên khách: <b>{{ order?.fullname }}</b></div>
+        <div>Email: <b>{{ order?.email }}</b></div>
+        <div>Địa chỉ: <b>{{ order?.address }}</b></div>
+        <div>Điện thoại: <b>{{ order?.phone }}</b></div>
+
+        <div class="mt-3">Sản phẩm:</div>
+        <table class="table table-sm align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>Ảnh</th>
+              <th>Tên</th>
+              <th>Số lượng</th>
+              <th>Giá</th>
+              <th>Thành tiền</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let item of order?.items; trackBy: trackById">
+              <td><img [src]="item.image || '/image/noimg.png'" width="50" /></td>
+              <td>{{ item.title }}</td>
+              <td>{{ item.quantity }}</td>
+              <td>{{ item.price | number }} đ</td>
+              <td>{{ (item.price * item.quantity) | number }} đ</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="mt-3 text-end">
+          <div>Tạm tính: <b>{{ order?.subtotal || order?.totalAmount | number }} đ</b></div>
+          <div>Phí ship: <b>{{ order?.shipping || 0 | number }} đ</b></div>
+          <strong class="fs-5 text-danger">
+            Tổng tiền: {{ order?.total || order?.totalAmount | number }} đ
+          </strong>
+        </div>
+      </ng-template>
+    </div>
+  </div>
+
+  <div class="text-center">
+    <a class="btn btn-primary me-2" routerLink="/">Về trang chủ</a>
+    <a class="btn btn-outline-secondary" [routerLink]="['/order', order?.id]">Xem chi tiết đơn hàng</a>
+  </div>
+</div>

@@ -1,0 +1,231 @@
+<div class="p-0">
+  <h2 class="text-lg font-bold mb-2">Customer Management</h2>
+  <table class="table table-bordered align-middle">
+    <thead>
+      <tr class="bg-gray-200">
+        <th class="border p-2">ID</th>
+        <th class="border p-2">Username</th>
+        <th class="border p-2">Password</th>
+        <th class="border p-2">Fullname</th>
+        <th class="border p-2">Phone</th>
+        <th class="border p-2">Email</th>
+        <th class="border p-2">Address</th>
+        <th class="border p-2">Unlock</th>
+        <th class="border p-2" style="width: 150px">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (customer of customers(); track $index) {
+      <tr>
+        <td class="border p-2 text-center">{{ customer.id }}</td>
+        <td class="border p-2 text-center">
+          <input
+            type="text"
+            class="form-control"
+            name="username0"
+            [(ngModel)]="customer.username"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="border p-2" style="position: relative">
+          <form>
+            <input
+              type="text"
+              [value]="customer.username"
+              name="hidden-username-{{ customer.id }}"
+              style="display: none"
+              tabindex="-1"
+              aria-hidden="true"
+              autocomplete="username"
+            />
+
+            <input
+              [type]="showPasswords()[customer.id!] ? 'text' : 'password'"
+              class="form-control"
+              [(ngModel)]="customer.password"
+              name="password"
+              autocomplete="new-password"
+              [disabled]="editingId() !== customer.id"
+              style="padding-right: 30px"
+            />
+            <span
+              (click)="togglePasswordVisibility(customer.id!)"
+              style="
+                position: absolute;
+                right: 15px;
+                top: 50%;
+                transform: translateY(-50%);
+                cursor: pointer;
+              "
+            >
+              <!-- {{ showPasswords[customer.id!] ? '🙈' : '👁' }} -->
+              <i class="{{ showPasswords()[customer.id!] ? 'bi bi-eye-slash' : 'bi bi-eye' }}"></i>
+            </span>
+          </form>
+        </td>
+
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="fullname"
+            [(ngModel)]="customer.fullname"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="phone"
+            [(ngModel)]="customer.phone"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="email"
+            [(ngModel)]="customer.email"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="address"
+            [(ngModel)]="customer.address"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="text-center">
+          <input
+            type="checkbox"
+            class="form-check-input"
+            name="islocked"
+            [(ngModel)]="customer.islocked"
+            [disabled]="editingId() !== customer.id"
+          />
+        </td>
+        <td class="border p-2 text-center">
+          @if(editingId() === customer.id){
+          <button
+            (click)="updateCustomer()"
+            class="btn btn-sm btn-info text-white px-2 py-0 rounded"
+          >
+            Save
+          </button>
+          <button
+            (click)="cancelEdit()"
+            class="btn btn-secondary btn-sm text-white px-2 py-0 rounded ml-2"
+          >
+            Cancel
+          </button>
+          } @else {
+          <button
+            (click)="editCustomer(customer.id!)"
+            class="btn btn-warning btn-sm text-white px-2 py-0 rounded"
+          >
+            Edit
+          </button>
+          <button
+            (click)="deleteCustomer(customer.id!)"
+            class="btn btn-danger btn-sm text-white px-2 py-0 rounded ml-2"
+          >
+            Delete
+          </button>
+          }
+        </td>
+      </tr>
+      }
+
+      <!-- new -->
+      <tr>
+        <td class="border p-2 text-center">New</td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="username1"
+            [(ngModel)]="formNewCustomer.username"
+          />
+        </td>
+
+        <td style="position: relative">
+          <form>
+            <input
+              type="text"
+              [value]="formNewCustomer.username"
+              name="hidden-username-1"
+              style="display: none"
+              tabindex="-1"
+              aria-hidden="true"
+              autocomplete="username"
+            />
+            <input
+              [type]="showPasswords()['new'] ? 'text' : 'password'"
+              class="form-control"
+              [(ngModel)]="formNewCustomer.password"
+              style="padding-right: 30px"
+              name="password"
+              autocomplete="new-password"
+            />
+            <span
+              (click)="togglePasswordVisibility('new')"
+              style="
+                position: absolute;
+                right: 15px;
+                top: 50%;
+                transform: translateY(-50%);
+                cursor: pointer;
+              "
+            >
+              <!-- {{ showPasswords['new'] ? '🙈' : '👁' }} -->
+              <i class="{{ showPasswords()['new'] ? 'bi bi-eye-slash' : 'bi bi-eye' }}"></i>
+            </span>
+          </form>
+        </td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="fullname"
+            [(ngModel)]="formNewCustomer.fullname"
+          />
+        </td>
+        <td class="border p-2">
+          <input type="text" class="form-control" name="phone" [(ngModel)]="formNewCustomer.phone" />
+        </td>
+        <td class="border p-2">
+          <input type="text" class="form-control" name="email" [(ngModel)]="formNewCustomer.email" />
+        </td>
+        <td class="border p-2">
+          <input
+            type="text"
+            class="form-control"
+            name="address"
+            [(ngModel)]="formNewCustomer.address"
+          />
+        </td>
+        <td class="text-center">
+          <input
+            type="checkbox"
+            class="form-check-input"
+            name="islocked"
+            [(ngModel)]="formNewCustomer.islocked"
+          />
+        </td>
+        <td class="border p-2 text-center">
+          <button
+            (click)="addCustomer()"
+            class="btn btn-sm btn-primary text-white px-2 py-0 rounded"
+          >
+            Add
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,43 @@
+<div class="news-container">
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <h1>TIN TỨC & KHUYẾN MÃI</h1>
+    <p>
+      Cập nhật nhanh nhất các xu hướng laptop và ưu đãi độc quyền chỉ có tại
+      <span class="highlight">GKSTORE</span>
+    </p>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input
+      type="text"
+      placeholder="Tìm kiếm bài viết về laptop..."
+      [(ngModel)]="searchTerm"
+    />
+    <button (click)="searchNews()">Tìm kiếm</button>
+  </div>
+
+  <!-- News Grid -->
+  <div class="news-grid">
+    @for (news of filteredNews; track news.id) {
+    <div class="news-card">
+      <img [src]="news.image" alt="{{ news.title }}" />
+      <div class="card-content">
+        <span class="tag">{{ news.category }}</span>
+        <h3>{{ news.title }}</h3>
+        <p>{{ news.excerpt }}</p>
+
+        <div class="meta">
+          <span><i class="fa fa-clock"></i> {{ news.date | date: 'shortDate' }}</span>
+          <span><i class="fa fa-eye"></i> {{ news.views }} lượt xem</span>
+        </div>
+
+        <a [href]="news.externalUrl" target="_blank" class="read-more">
+          Đọc tiếp → <i class="fa fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+    }
+  </div>
+</div>

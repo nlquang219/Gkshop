@@ -1,0 +1,141 @@
+<div class="mx-auto">
+  <h2 class="font-bold mb-4">Employee Management</h2>
+  @if (authService.hasPermission('create')) {
+    <button
+      (click)="handleAdd()"
+      [disabled]="editingId() !== null || formUser !== null"
+      class="btn btn-primary btn-sm text-white rounded-md mb-2"
+    >
+      Add New
+    </button>
+  }
+  <div class="table-responsive-md">
+    <table class="table table-striped table-hover table-bordered align-middle">
+      <thead>
+        <tr class="bg-gray-200">
+          <th class="border p-2">ID</th>
+          <th class="border p-2">Image</th>
+          <th class="border p-2">Username</th>
+          <th class="border p-2">Fullname</th>
+          <th class="border p-2">Email</th>
+          <th class="border p-2">Phone</th>
+          <th class="border p-2">Address</th>
+          <th class="border p-2" style="width: 150px">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @if (formUser && formEmployee && !editingId()) {
+          <tr class="border">
+            <td class="border p-2">{{ formUser.id }}</td>
+            <td class="border p-2">
+              <input
+                type="file"
+                accept="image/*"
+                #addFileInput
+                (change)="handleImageChange($event, false)"
+                [id]="'file-input-add' + (formUser.id || '')"
+                class="form-control"
+                style="display:none"
+              />
+              <img
+                [src]="formEmployee.image || '/image/avatar.jpg'"
+                alt="Preview"
+                width="40"
+                style="cursor:pointer"
+                (click)="addFileInput.click()"
+              />
+            </td>
+            <td class="border p-2">
+              <input type="text" name="username" [(ngModel)]="formUser.username" class="form-control" />
+            </td>
+            <td class="border p-2">
+              <input type="text" name="fullname" [(ngModel)]="formEmployee.fullname" class="form-control" />
+            </td>
+            <td class="border p-2">
+              <input type="email" name="email" [(ngModel)]="formEmployee.email" class="form-control" />
+            </td>
+            <td class="border p-2">
+              <input type="text" name="phone" [(ngModel)]="formEmployee.phone" class="form-control" />
+            </td>
+            <td class="border p-2">
+              <input type="text" name="address" [(ngModel)]="formEmployee.address" class="form-control" />
+            </td>
+            <td class="border p-2">
+              <button (click)="handleSave()" class="btn btn-sm btn-info px-1 py-1">Save</button>
+              <button (click)="handleCancel()" class="btn btn-sm btn-secondary px-1 py-1">Cancel</button>
+            </td>
+          </tr>
+        }
+        @for (user of users; track $index) {
+          <tr class="border">
+            <td class="border p-2">{{ user.id }}</td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input
+                  type="file"
+                  accept="image/*"
+                  #editFileInput
+                  (change)="handleImageChange($event, true)"
+                  [id]="'file-input-edit' + (user.id || '')"
+                  style="display:none"
+                  class="form-control"
+                />
+                <img
+                  [src]="formEmployee.image || '/image/avatar.jpg'"
+                  alt="Avatar"
+                  width="40"
+                  (click)="editFileInput.click()"
+                  style="cursor:pointer"
+                />
+              } @else {
+                <img
+                  [src]="getEmployee(user.id || '')?.image || '/image/avatar.jpg'"
+                  alt="Avatar"
+                  width="40"
+                />
+              }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input type="text" name="username" [(ngModel)]="formUser.username" class="form-control" />
+              } @else { {{ user.username }} }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input type="text" name="fullname" [(ngModel)]="formEmployee.fullname" class="form-control" />
+              } @else { {{ getEmployee(user.id || '')?.fullname }} }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input type="email" name="email" [(ngModel)]="formEmployee.email" class="form-control" />
+              } @else { {{ getEmployee(user.id || '')?.email }} }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input type="text" name="phone" [(ngModel)]="formEmployee.phone" class="form-control" />
+              } @else { {{ getEmployee(user.id || '')?.phone }} }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <input type="text" name="address" [(ngModel)]="formEmployee.address" class="form-control" />
+              } @else { {{ getEmployee(user.id || '')?.address }} }
+            </td>
+            <td class="border p-2">
+              @if (editingId() === user.id && formUser && formEmployee) {
+                <button (click)="handleSave()" class="btn btn-sm btn-info px-1 py-1">Save</button>
+                <button (click)="handleCancel()" class="btn btn-sm btn-secondary px-1 py-1">Cancel</button>
+              } @else {
+                @if(authService.hasPermission('update')) {
+                  <button (click)="handleEdit(user.id || '')" [disabled]="formUser !== null" class="btn btn-warning btn-sm px-1 py-1">Edit</button>
+                }
+                @if(authService.hasPermission('delete')) {
+                  <button (click)="handleDelete(user.id || '')" [disabled]="formUser !== null" class="btn btn-danger btn-sm px-1 py-1">Delete</button>
+                }
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

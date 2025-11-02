@@ -1,0 +1,136 @@
+/* Toàn bộ nền */
+.auth-container {
+  min-height: 100vh; /* Chiều cao chiếm toàn màn hình */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0a1f3d, #1e3c72);
+  overflow: hidden; /* ✅ Ngăn tràn */
+}
+
+/* Thẻ card chứa form */
+.auth-card {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: slideDownFade 0.8s ease;
+}
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-40px); /* trượt từ trên xuống */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Logo */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo i {
+  font-size: 40px;
+  color: #003580;
+}
+
+.logo h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #003580;
+  margin-top: 10px;
+}
+
+/* Tiêu đề và mô tả */
+h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #001f4d;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* Form */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+  color: #001f4d;
+  display: block;
+  margin-bottom: 2px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #003580;
+  outline: none;
+}
+
+.error {
+  font-size: 13px;
+  color: #e63946;
+  margin-top: 4px;
+}
+
+/* Nút đăng ký */
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(to right, #003580, #0059b3);
+  color: #fff;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #002b66, #004b99);
+}
+
+/* Footer */
+.auth-footer {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.auth-footer a {
+  color: #003580;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Đảm bảo không bị tràn trên mobile */
+@media (max-height: 700px) {
+  .auth-container {
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+}

@@ -1,0 +1,152 @@
+<!-- dashboard.component.html -->
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar desktop -->
+    <nav class="col-md-2 d-none d-md-block bg-dark sidebar">
+      <div class="position-sticky pt-3">
+        <h4 class="text-center">Hi Admin</h4>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link active" href="#"> <i class="bi bi-speedometer2"></i> Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><i class="bi bi-house"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/ebook']" routerLinkActive="router-link-active" ><i class="bi bi-box-seam"></i> Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/orders']" routerLinkActive="router-link-active">
+              <i class="bi bi-bag"></i> Orders
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/employee']" routerLinkActive="router-link-active" > <i class="bi bi-people"></i> Employees</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/customer']" routerLinkActive="router-link-active"> <i class="bi bi-person-badge"></i> Customers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-shield-lock"></i> Permissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-key"></i> Role Permissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-gear"></i> Settings</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Offcanvas Sidebar for Mobile -->
+    <div class="offcanvas offcanvas-start d-md-none" tabindex="-1" id="mobileSidebar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link active" href="#"> <i class="bi bi-speedometer2"></i> Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><i class="bi bi-house"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/ebook']" routerLinkActive="router-link-active" ><i class="bi bi-box-seam"></i> Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/orders']" routerLinkActive="router-link-active">
+              <i class="bi bi-bag"></i> Orders
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/employee']" routerLinkActive="router-link-active"> <i class="bi bi-people"></i> Employees</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['/dashboard/customer']" routerLinkActive="router-link-active"> <i class="bi bi-person-badge"></i> Customers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-shield-lock"></i> Permissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-key"></i> Role Permissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <i class="bi bi-gear"></i> Settings</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+      <div
+        class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
+      >
+        <div class="d-flex align-items-center">
+          <!-- Toggle button for mobile -->
+          <button
+            class="btn btn-primary d-md-none me-3"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileSidebar"
+          >
+            ☰ Menu
+          </button>
+          <h1 class="h2 mb-0">Dashboard</h1>
+        </div>
+        <div class="btn-toolbar mb-2 mb-md-0">
+          <div class="btn-group me-2">
+            <button type="button" class="btn btn-sm btn-outline-secondary">Notifications</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary">Logout</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div class="row mb-4">
+        <div class="col-md-3">
+          <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Users</h5>
+              <p class="card-text">1,245</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Revenue</h5>
+              <p class="card-text">$12,400</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Orders</h5>
+              <p class="card-text">320</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-white bg-danger mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Low Stock</h5>
+              <p class="card-text">18 Items</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="row">
+        <router-outlet></router-outlet>
+      </div>
+
+      <!-- Table -->
+    </main>
+  </div>
+</div>

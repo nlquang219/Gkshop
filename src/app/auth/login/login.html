@@ -1,0 +1,62 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="logo">
+      <i class="fa fa-laptop-medical"></i>
+      <h2>GKSTORE</h2>
+    </div>
+
+    <h3>Đăng nhập</h3>
+    <p>Vui lòng nhập thông tin tài khoản của bạn để tiếp tục mua sắm.</p>
+
+    <form (ngSubmit)="onSignin()" autocomplete="off">
+      <!-- Email -->
+      <div class="form-group">
+        <label>Tên đăng nhập</label>
+        <input
+          type="text"
+          [(ngModel)]="username"
+          name="username"
+          placeholder="Nhập Username"
+          required
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="form-group position-relative">
+        <label>Mật khẩu</label>
+        <input
+          [type]="showPassword ? 'text' : 'password'"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="Nhập mật khẩu"
+          required
+        />
+        <span (click)="passWordVisibility()">
+          <i class="{{ showPassword ? 'bi bi-eye-slash' : 'bi bi-eye' }}"></i>
+        </span>
+      </div>
+
+      <!-- Remember me -->
+      <div class="form-check text-start mb-3">
+        <input class="form-check-input" type="checkbox" id="rememberMe"  />
+        <label class="form-check-label" for="rememberMe">Ghi nhớ mật khẩu</label>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn-primary">Đăng nhập</button>
+
+      <!-- Error -->
+      @if (error) {
+        <p class="error mt-2 text-center">{{ error }}</p>
+      }
+
+      <div class="auth-footer">
+        <a href="#">Quên mật khẩu?</a>
+        <p>
+          Bạn chưa có tài khoản?
+          <a routerLink="/signup">Đăng ký ngay</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</div>

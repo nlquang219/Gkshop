@@ -1,0 +1,489 @@
+{
+  "books": [
+    {
+      "id": "67d0",
+      "title": "ASUS ZenBook 14 OLED (UX3405)",
+      "image": "/image/rog1.png",
+      "category": "new",
+      "author": "ASUS",
+      "description": "ASUS ZenBook 14 OLED UX3405 trang bị vi xử lý Intel Core Ultra 7 155H, RAM 16GB, SSD 1TB và màn hình OLED 14 inch 2.8K. Thiết kế siêu mỏng nhẹ 1.2kg, pin 75Wh cho thời lượng hơn 14 giờ, hướng tới người dùng văn phòng cao cấp.",
+      "price": 28990000,
+      "discount": 10,
+      "stock": 60,
+      "publishDate": "2025"
+    },
+    {
+      "id": "67d1",
+      "title": "Dell Inspiron 14 7430 2-in-1",
+      "image": "/image/dell_inspiron14.png",
+      "category": "new",
+      "author": "Dell",
+      "description": "Dell Inspiron 14 7430 2-in-1 sở hữu CPU Intel Core Ultra 5 135U, RAM 16GB, SSD 512GB. Màn hình cảm ứng xoay gập 360 độ Full HD+, viền mỏng và bút stylus hỗ trợ. Phù hợp cho sinh viên và người làm việc di động.",
+      "price": 23990000,
+      "discount": 10,
+      "stock": 55,
+      "publishDate": "2025"
+    },
+    {
+      "id": "67d2",
+      "title": "Lenovo IdeaPad 5 Pro 16 2024",
+      "image": "/image/lenovo_ideapad5pro.png",
+      "category": "new",
+      "author": "Lenovo",
+      "description": "Lenovo IdeaPad 5 Pro 16 sở hữu CPU AMD Ryzen 7 7735HS, RAM 16GB, SSD 1TB và màn hình QHD+ 16 inch tần số quét 120Hz. Vỏ nhôm nguyên khối, hiệu năng cao trong tầm giá, lý tưởng cho học tập, làm việc và giải trí.",
+      "price": 22990000,
+      "discount": 10,
+      "stock": 70,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d3",
+      "title": "HP Pavilion Plus 14 2024",
+      "image": "/image/hp_pavilion14.png",
+      "category": "new",
+      "author": "HP",
+      "description": "HP Pavilion Plus 14 2024 trang bị CPU Intel Core Ultra 7, RAM 16GB, SSD 1TB, màn hình OLED 2.8K tỉ lệ 16:10. Thiết kế gọn nhẹ, pin lâu, phù hợp dân văn phòng hiện đại và sáng tạo nội dung cơ bản.",
+      "price": 25990000,
+      "discount": 10,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d4",
+      "title": "Acer Swift X 14 2024",
+      "image": "/image/acer_swiftx14.png",
+      "category": "new",
+      "author": "Acer",
+      "description": "Acer Swift X 14 2024 mang CPU Intel Core Ultra 7, GPU RTX 4050, RAM 32GB, SSD 1TB. Màn hình OLED 2.8K chuẩn màu, khung nhôm sang trọng, hướng tới nhà sáng tạo nội dung và dân thiết kế.",
+      "price": 34990000,
+      "discount": 10,
+      "stock": 45,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d5",
+      "title": "MSI Modern 15 H B13M",
+      "image": "/image/msi_modern15.png",
+      "category": "new",
+      "author": "MSI",
+      "description": "MSI Modern 15 H B13M sử dụng CPU Intel Core i7-13620H, RAM 16GB, SSD 512GB. Màn hình 15.6 inch Full HD, thiết kế thanh lịch, nhẹ 1.7kg, phù hợp học sinh, sinh viên và nhân viên văn phòng.",
+      "price": 18990000,
+      "discount": 10,
+      "stock": 80,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d6",
+      "title": "Gigabyte G5 KF5 2024",
+      "image": "/image/gigabyte_g5kf5.png",
+      "category": "new",
+      "author": "Gigabyte",
+      "description": "Gigabyte G5 KF5 sở hữu CPU Intel Core i7-13620H, GPU RTX 4060, RAM 16GB, SSD 1TB, màn hình 15.6 inch Full HD 144Hz. Một lựa chọn gaming giá tốt với hiệu năng vượt tầm giá dưới 30 triệu.",
+      "price": 27990000,
+      "discount": 10,
+      "stock": 40,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d7",
+      "title": "ASUS ROG Strix G16 2025",
+      "image": "/image/rog2.png",
+      "category": "new",
+      "author": "ASUS",
+      "description": "ASUS ROG Strix G16 2025 trang bị CPU Intel Core i9-14900HX, GPU RTX 4070, RAM 32GB, SSD 1TB, màn hình 16 inch QHD+ 240Hz. Hệ thống tản nhiệt ROG Intelligent Cooling, bàn phím RGB, đỉnh cao gaming.",
+      "price": 54990000,
+      "discount": 10,
+      "stock": 35,
+      "publishDate": "2025"
+    },
+    {
+      "id": "67d8",
+      "title": "Dell G15 5530 Gaming",
+      "image": "/image/dell_g15.png",
+      "category": "new",
+      "author": "Dell",
+      "description": "Dell G15 5530 với CPU Intel Core i7-13650HX, GPU RTX 4060, RAM 16GB, SSD 1TB. Màn hình 15.6 inch 165Hz, tản nhiệt kép, thiết kế hầm hố và độ bền cao, dành cho game thủ phổ thông.",
+      "price": 31990000,
+      "discount": 10,
+      "stock": 40,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d9",
+      "title": "Lenovo LOQ 15 2024",
+      "image": "/image/lenovo_loq15.png",
+      "category": "new",
+      "author": "Lenovo",
+      "description": "Lenovo LOQ 15 2024 trang bị CPU AMD Ryzen 7 7840HS, GPU RTX 4050, RAM 16GB, SSD 1TB. Màn hình 15.6 inch 165Hz, bàn phím RGB, hiệu năng mạnh trong tầm giá 30 triệu.",
+      "price": 28990000,
+      "discount": 10,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d10",
+      "title": "HP Victus 16 2024",
+      "image": "/image/hp_victus16.png",
+      "category": "new",
+      "author": "HP",
+      "description": "HP Victus 16 2024 dùng CPU Intel Core i7-13700HX, GPU RTX 4060, RAM 16GB, SSD 1TB. Màn hình 16.1 inch 165Hz, thiết kế tối giản, hiệu năng gaming mạnh mẽ trong tầm trung.",
+      "price": 32990000,
+      "discount": 10,
+      "stock": 45,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d11",
+      "title": "Acer Nitro 5 AN515-58",
+      "image": "/image/acer_nitro5.png",
+      "category": "new",
+      "author": "Acer",
+      "description": "Acer Nitro 5 AN515-58 sở hữu CPU Intel Core i5-12500H, GPU RTX 3050Ti, RAM 16GB, SSD 512GB, màn hình 144Hz. Phù hợp sinh viên, game thủ casual với giá rẻ mà hiệu năng ổn định.",
+      "price": 21990000,
+      "discount": 10,
+      "stock": 70,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d12",
+      "title": "MSI Cyborg 15 A12VF",
+      "image": "/image/msi_cyborg15.png",
+      "category": "new",
+      "author": "MSI",
+      "description": "MSI Cyborg 15 A12VF với CPU Intel Core i7-12650H, GPU RTX 4060, RAM 16GB, SSD 1TB. Thiết kế xuyên thấu độc đáo, bàn phím LED xanh, gaming giá tốt nhất phân khúc.",
+      "price": 26990000,
+      "discount": 10,
+      "stock": 45,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d13",
+      "title": "Gigabyte Aero 14 OLED 2024",
+      "image": "/image/gigabyte_aero14.webp",
+      "category": "new",
+      "author": "Gigabyte",
+      "description": "Gigabyte Aero 14 OLED 2024 hướng đến nhà sáng tạo nội dung, với CPU Intel Core Ultra 7 155H, GPU RTX 4050, RAM 32GB, SSD 1TB. Màn OLED 2.8K 100% DCI-P3, mỏng nhẹ, vỏ nhôm cao cấp.",
+      "price": 46990000,
+      "discount": 10,
+      "stock": 30,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d14",
+      "title": "LG Gram SuperSlim 15 2024",
+      "image": "/image/lg_gram_superslim.jpg",
+      "category": "new",
+      "author": "LG",
+      "description": "LG Gram SuperSlim 15 2024 nặng chỉ 990g, CPU Intel Core Ultra 7, RAM 16GB, SSD 1TB, màn OLED Full HD+. Pin 60Wh, thiết kế mỏng 10.9mm — laptop di động nhẹ nhất trong phân khúc cao cấp.",
+      "price": 37990000,
+      "discount": 10,
+      "stock": 25,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d15",
+      "title": "ASUS TUF Gaming F15 FX506HF",
+      "image": "/image/asus_tuf15.webp",
+      "category": "new",
+      "author": "ASUS",
+      "description": "Laptop gaming ASUS TUF Gaming F15 FX506HF với CPU Intel Core i5-11400H, RAM 16GB, SSD 512GB và GPU NVIDIA RTX 2050. Màn hình 15.6\" 144Hz, thiết kế bền bỉ đạt chuẩn quân đội, phù hợp cho game thủ và dân đa nhiệm.",
+      "price": 20990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d16",
+      "title": "Dell XPS 15 9530",
+      "image": "/image/dell_xps15.jpg",
+      "category": "new",
+      "author": "Dell",
+      "description": "Laptop Dell XPS 15 9530 sở hữu màn hình OLED 3.5K, CPU Intel Core i7-13700H, RAM 32GB, SSD 1TB và GPU NVIDIA RTX 4050. Vỏ nhôm sang trọng, trọng lượng khoảng 1.8kg, hướng tới người dùng sáng tạo nội dung chuyên nghiệp.",
+      "price": 56990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d17",
+      "title": "Lenovo Legion 5 Pro 16ARH7",
+      "image": "/image/legion1.png",
+      "category": "new",
+      "author": "Lenovo",
+      "description": "Lenovo Legion 5 Pro 16ARH7 trang bị CPU AMD Ryzen 7 6800H, GPU NVIDIA RTX 3060, RAM 16GB, SSD 1TB. Màn hình QHD+ 165Hz chuẩn màu 100% sRGB và thiết kế kim loại cao cấp cho trải nghiệm gaming đồ họa mạnh.",
+      "price": 38990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d18",
+      "title": "MSI Katana 15 B13VEK",
+      "image": "/image/msi_katana15.png",
+      "category": "new",
+      "author": "MSI",
+      "description": "MSI Katana 15 B13VEK với CPU Intel Core i7-13620H, GPU NVIDIA RTX 4050, RAM 16GB, SSD 1TB. Hệ thống tản nhiệt Cooler Boost 5 và bàn phím LED RGB 4 vùng mang lại trải nghiệm chơi game và livestream mượt mà.",
+      "price": 32990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d19",
+      "title": "HP Omen 16 2024",
+      "image": "/image/hp_omen16.png",
+      "category": "new",
+      "author": "HP",
+      "description": "HP Omen 16 (2024) trang bị CPU Intel Core i7-13700HX, GPU NVIDIA RTX 4070, RAM 32GB, SSD 1TB. Màn hình 16.1\" QHD 240Hz, thiết kế tối giản và hệ thống tản nhiệt hiệu quả cho game thủ chuyên nghiệp.",
+      "price": 41990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d20",
+      "title": "Acer Predator Helios 16 PH16-71",
+      "image": "/image/acer_helios16.png",
+      "category": "new",
+      "author": "Acer",
+      "description": "Acer Predator Helios 16 PH16-71 sở hữu CPU Intel Core i9-13900HX, GPU NVIDIA RTX 4070, RAM 32GB, SSD 1TB. Màn hình 16\" Mini LED 240Hz và thiết kế gaming mạnh mẽ cho hiệu suất tối đa.",
+      "price": 47990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d21",
+      "title": "ASUS ROG Zephyrus G14 GA402XV",
+      "image": "/image/rog2.png",
+      "category": "new",
+      "author": "ASUS",
+      "description": "ASUS ROG Zephyrus G14 GA402XV là laptop gaming nhỏ gọn với CPU AMD Ryzen 9 7940HS, GPU NVIDIA RTX 4060, RAM 16GB, SSD 1TB. Màn hình QHD+ 165Hz, trọng lượng chỉ khoảng 1.6kg, lý tưởng cho di động và chơi game cao cấp.",
+      "price": 46990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d23",
+      "title": "LG Gram 16 (2025)",
+      "image": "/image/lg_gram16.jpg",
+      "category": "new",
+      "author": "LG",
+      "description": "LG Gram 16 (2025) nổi bật với trọng lượng chỉ khoảng 1.19kg, CPU Intel Core i7-1360P, RAM 16GB, SSD 1TB. Màn hình 16\" WQXGA, pin 80Wh, cực kỳ phù hợp cho người làm việc di động và sáng tạo nội dung.",
+      "price": 35990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2025"
+    },
+    {
+      "id": "67d24",
+      "title": "Huawei MateBook X Pro 2024",
+      "image": "/image/huawei_matebookxpro.webp",
+      "category": "new",
+      "author": "Huawei",
+      "description": "Huawei MateBook X Pro 2024 có thiết kế siêu mỏng nhẹ, khung nhôm nguyên khối. CPU Intel Core Ultra 7 155H, RAM 16GB, SSD 1TB. Màn hình cảm ứng 3.1K tuyệt đẹp, dành cho văn phòng cao cấp và sáng tạo nội dung.",
+      "price": 42990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d25",
+      "title": "MSI Stealth 14 Studio A13VF",
+      "image": "/image/msi_stealth14.png",
+      "category": "new",
+      "author": "MSI",
+      "description": "MSI Stealth 14 Studio A13VF mang thiết kế cực kỳ nhỏ gọn, CPU Intel Core i7-13700H, GPU NVIDIA RTX 4060, RAM 16GB, SSD 1TB. Màn hình QHD+ 240Hz, trọng lượng chỉ khoảng 1.7kg — dành cho dân sáng tạo di động.",
+      "price": 45990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d26",
+      "title": "Lenovo Yoga 7i 14 2-in-1 2024",
+      "image": "/image/lenovo_yoga7i.jpg",
+      "category": "new",
+      "author": "Lenovo",
+      "description": "Lenovo Yoga 7i 14 2-in-1 là laptop lai cảm ứng xoay 360 độ, CPU Intel Core Ultra 7, RAM 16GB, SSD 1TB, màn hình OLED 2.8K, trọng lượng chỉ khoảng 1.4kg. Phù hợp cho người sáng tạo và đa nhiệm linh hoạt.",
+      "price": 31990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    },
+    {
+      "id": "67d27",
+      "title": "HP Envy 16 2024",
+      "image": "/image/hp_envy16.png",
+      "category": "new",
+      "author": "HP",
+      "description": "HP Envy 16 (2024) sở hữu CPU Intel Core i7-13700H, GPU NVIDIA RTX 4060, RAM 16GB, SSD 1TB. Màn hình 16\" 2.5K 120Hz, thiết kế kim loại sang trọng — phù hợp cho sáng tạo, thiết kế đồ họa và kể cả chơi game nhẹ.",
+      "price": 37990000,
+      "discount": 15,
+      "stock": 50,
+      "publishDate": "2024"
+    }
+  ],
+  "categories": [
+    {
+      "name": "TẤT CẢ EBOOK",
+      "icon": "",
+      "id": "5b95"
+    },
+    {
+      "name": "ASUS",
+      "icon": "/image/asus.jpg",
+      "id": "cad4"
+    },
+    {
+      "name": "Acer",
+      "icon": "/image/acer.jpg",
+      "id": "6243"
+    },
+    {
+      "name": "Dell",
+      "icon": "/image/dell.jpg",
+      "id": "e613"
+    },
+    {
+      "name": "HP",
+      "icon": "/image/hp.jpg",
+      "id": "7c32"
+    },
+    {
+      "name": "Lenovo",
+      "icon": "/image/lenovo.jpg",
+      "id": "dd5b"
+    },
+    {
+      "name": "MSI",
+      "icon": "/image/msi.jpg",
+      "id": "68ef"
+    },
+    {
+      "name": "Gigabyte",
+      "icon": "/image/gigabyte.png",
+      "id": "aa3d"
+    },
+    {
+      "name": "LG",
+      "icon": "/image/lg.png",
+      "id": "78c3"
+    },
+    {
+      "name": "Huawei",
+      "icon": "/image/huawei.png",
+      "id": "8071"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "role": "admin",
+      "islocked": false,
+      "permissions": [
+        "create",
+        "update",
+        "delete"
+      ]
+    },
+    {
+      "id": "2",
+      "username": "user1",
+      "email": "user1@example.com",
+      "password": "123456",
+      "role": "user",
+      "islocked": false,
+      "permissions": [
+        "create",
+        "update"
+      ]
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "id": "1761897007168",
+      "customerId": "guest",
+      "customerName": "Khách hàng",
+      "email": "example@email.com",
+      "totalAmount": 28990000,
+      "status": "processing",
+      "createdAt": "2025-10-31T07:50:07.168Z",
+      "items": [
+        {
+          "productId": "67d0",
+          "productName": "ASUS ZenBook 14 OLED (UX3405)",
+          "quantity": 1,
+          "price": 28990000
+        }
+      ]
+    }
+  ],
+  "employees": [
+    {
+      "id": "e1",
+      "firstName": "Nguyen",
+      "lastName": "An",
+      "email": "an.nguyen@company.com",
+      "position": "Manager",
+      "phone": "0901000001",
+      "hireDate": "2023-01-15"
+    },
+    {
+      "id": "e2",
+      "firstName": "Tran",
+      "lastName": "Binh",
+      "email": "binh.tran@company.com",
+      "position": "Sales",
+      "phone": "0901000002",
+      "hireDate": "2024-03-10"
+    },
+    {
+      "id": "1",
+      "image": "/image/avatar.jpg",
+      "fullname": "admin",
+      "email": "admin@gmail.com",
+      "phone": "",
+      "address": ""
+    },
+    {
+      "id": "2",
+      "image": "/image/avatar.jpg",
+      "fullname": "user1",
+      "email": "user1@example.com",
+      "phone": "",
+      "address": ""
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1",
+      "username": "hoale",
+      "password": "123456",
+      "fullname": "Le Thi Hoa",
+      "email": "hoa.le@example.com",
+      "phone": "0912000001",
+      "address": "123 Le Loi, HN",
+      "created_at": "2025-01-10",
+      "role": "customer",
+      "islocked": false
+    },
+    {
+      "id": "c2",
+      "username": "ducpham",
+      "password": "123456",
+      "fullname": "Pham Van Duc",
+      "email": "duc.pham@example.com",
+      "phone": "0912000002",
+      "address": "45 Nguyen Trai, HCM",
+      "created_at": "2025-02-20",
+      "role": "customer",
+      "islocked": false
+    }
+  ]
+}

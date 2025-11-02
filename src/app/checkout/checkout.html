@@ -1,0 +1,52 @@
+<div class="container py-5">
+  <h2 class="mb-4">Thanh toán</h2>
+
+  <form (ngSubmit)="submitOrder()" #checkoutForm="ngForm">
+    <div class="row">
+      <div class="col-md-6">
+        <h4>Thông tin khách hàng</h4>
+
+        <div class="mb-3">
+          <label>Họ tên</label>
+          <input type="text" class="form-control" [(ngModel)]="customerName" name="customerName" required />
+        </div>
+
+        <div class="mb-3">
+          <label>Email</label>
+          <input type="email" class="form-control" [(ngModel)]="customerEmail" name="customerEmail" required readonly />
+        </div>
+
+        <div class="mb-3">
+          <label>Số điện thoại</label>
+          <input type="text" class="form-control" [(ngModel)]="customerPhone" name="customerPhone" />
+        </div>
+
+        <div class="mb-3">
+          <label>Địa chỉ</label>
+          <textarea class="form-control" [(ngModel)]="customerAddress" name="customerAddress"></textarea>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <h4>Sản phẩm thanh toán</h4>
+        <ul class="list-group mb-3">
+          <li class="list-group-item" *ngFor="let item of activeItems()">
+            {{ item.title }} (x{{ item.quantity }}) - {{ item.price | number }}₫
+          </li>
+        </ul>
+
+        <h5 class="fw-bold text-danger">
+          Tổng tiền: {{ totalAmount() | number }}₫
+        </h5>
+
+        <button class="btn btn-primary mt-3" [disabled]="submitting">
+          {{ submitting ? 'Đang xử lý...' : 'Xác nhận đặt hàng' }}
+        </button>
+
+        <button class="btn btn-outline-secondary mt-3 ms-2" (click)="goBackToCart()" type="button">
+          Quay lại giỏ hàng
+        </button>
+      </div>
+    </div>
+  </form>
+</div>

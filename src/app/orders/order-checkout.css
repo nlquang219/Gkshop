@@ -1,0 +1,28 @@
+.order-success-container {
+  padding: 40px 15px;
+}
+
+.order-info-card {
+  border-radius: 12px;
+  transition: box-shadow 0.3s;
+}
+
+.order-info-card:hover {
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+}
+
+.logo {
+  border-radius: 8px;
+}
+
+.table img {
+  border-radius: 6px;
+}
+
+.table th {
+  background-color: #f8f9fa;
+}
+
+.btn {
+  min-width: 140px;
+}

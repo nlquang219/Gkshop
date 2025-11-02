@@ -1,0 +1,53 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="logo">
+      <i class="fa fa-laptop-medical"></i>
+      <h2>GKSTORE</h2>
+    </div>
+
+    <h3>Đăng ký tài khoản</h3>
+    <p>Tạo tài khoản để mua sắm laptop và theo dõi đơn hàng của bạn.</p>
+
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label>Họ và tên</label>
+        <input type="text" formControlName="fullname" placeholder="Nguyễn Văn A" />
+        @if (registerForm.get('fullname')?.invalid && registerForm.get('fullname')?.touched) {
+          <div class="error">Vui lòng nhập họ tên đầy đủ</div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label>Tên đăng nhập</label>
+        <input type="text" formControlName="username" placeholder="gkuser123" />
+        @if (registerForm.get('username')?.invalid && registerForm.get('username')?.touched) {
+          <div class="error">Tên đăng nhập phải có ít nhất 4 ký tự</div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" formControlName="email" placeholder="example@email.com" />
+        @if (registerForm.get('email')?.invalid && registerForm.get('email')?.touched) {
+          <div class="error">Email không hợp lệ</div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label>Mật khẩu</label>
+        <input type="password" formControlName="password" placeholder="••••••••" />
+        @if (registerForm.get('password')?.invalid && registerForm.get('password')?.touched) {
+          <div class="error">Mật khẩu phải có ít nhất 6 ký tự</div>
+        }
+      </div>
+
+      <button type="submit" [disabled]="registerForm.invalid" class="btn-primary">
+        Đăng ký ngay
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      <p>Đã có tài khoản? <a routerLink="/login">Đăng nhập ngay</a></p>
+    </div>
+  </div>
+</div>

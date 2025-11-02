@@ -1,0 +1,50 @@
+<div class="container py-5">
+  <div *ngIf="loading" class="text-center py-5">Đang tải...</div>
+
+  <div *ngIf="!loading && order">
+    <div class="card">
+      <div class="card-body">
+        <h3 class="mb-3">Chi tiết đơn hàng <small class="text-muted">{{ order.id }}</small></h3>
+
+        <h5>Thông tin khách hàng</h5>
+        <div class="mb-3">
+          <div><strong>Tên:</strong> {{ order.customerName }}</div>
+          <div><strong>Email:</strong> {{ order.customerEmail }}</div>
+          <div *ngIf="order.customerAddress"><strong>Địa chỉ:</strong> {{ order.customerAddress }}</div>
+        </div>
+
+        <h5>Sản phẩm</h5>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Mã SP</th>
+              <th>Tên SP</th>
+              <th>Số lượng</th>
+              <th>Giá</th>
+              <th>Tổng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let it of order.items">
+              <td>{{ it.productId }}</td>
+              <td>{{ it.productName }}</td>
+              <td>{{ it.quantity }}</td>
+              <td>{{ it.price | number }} đ</td>
+              <td>{{ (it.price * it.quantity) | number }} đ</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="d-flex justify-content-between align-items-center mt-3">
+          <div>Ngày tạo: {{ order.createdAt | date:'short' }}</div>
+          <div class="fw-bold">Tổng: {{ order.totalAmount | number }} đ</div>
+        </div>
+
+        <div class="mt-4">
+          <button class="btn btn-outline-secondary me-2" (click)="router.navigate(['/orders'])">Quay lại danh sách</button>
+          <button class="btn btn-primary" (click)="router.navigate(['/'])">Về trang chủ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,184 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0a1f3d, #1e3c72);
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+.auth-card {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: slideDownFade 0.8s ease;
+}
+
+/* 🎬 Hiệu ứng trượt từ trên xuống + mờ dần */
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-40px); /* trượt từ trên xuống */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #0a1f3d;
+  margin-bottom: 20px;
+}
+
+.logo i {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.logo h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h3 {
+  font-weight: 600;
+  color: #0a1f3d;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0a1f3d;
+}
+
+input {
+  width: 100%;
+  padding: 10px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #0a1f3d;
+  box-shadow: 0 0 5px rgba(10, 31, 61, 0.4);
+  outline: none;
+}
+
+.error {
+  color: #e63946;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* nút chính */
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(90deg, #0a1f3d, #1e56a0);
+  color: white;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #1e56a0, #0a1f3d);
+  transform: translateY(-2px);
+}
+
+/* căn giữa icon con mắt */
+.form-group.position-relative {
+  position: relative;
+}
+
+.form-group.position-relative input {
+  padding-right: 42px;
+}
+
+.form-group.position-relative span {
+  position: absolute;
+  right: 12px;
+  top: 72%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #333;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.form-group.position-relative span:hover {
+  color: #1e56a0;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.form-group.position-relative span i {
+  font-size: 18px;
+}
+
+/* footer */
+.auth-footer {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth-footer a {
+  color: #1e56a0;
+  font-weight: 600;
+  margin-left: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+.form-check {
+ margin:0;
+ 
+
+  gap: 8px;
+ 
+}
+
+.form-check-input {
+  width: 16px;
+  height: 12px;
+  accent-color: #0a1f3d; /* đổi màu tick */
+  cursor: pointer;
+ transform: translateY(-2px); /* 🔹 đẩy lên 2px */
+}
+
+.form-check-label {
+  
+  color: #0a1f3d;
+  cursor: pointer;
+}

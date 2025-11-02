@@ -1,0 +1,183 @@
+/* src/app/orders/orders.component.css */
+
+:host {
+  display: block;
+  width: 100%;
+}
+
+/* === TỔNG THỂ === */
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* === HEADER === */
+h2 i {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.3rem;
+}
+
+/* === INPUT & SELECT === */
+.form-control,
+.form-select {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  transition: all 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  outline: none;
+}
+
+.input-group-text {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px 0 0 10px;
+}
+
+/* === BẢNG DỮ LIỆU === */
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  font-weight: 600;
+  color: #475569;
+  padding: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.table tbody td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-color: #f1f5f9;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f8fafc;
+  transition: background-color 0.2s ease;
+}
+
+/* === BADGE TRẠNG THÁI === */
+.badge {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4em 0.8em;
+  border-radius: 20px;
+  text-transform: none;
+}
+
+.badge-status-pending {
+  background-color: #fef3c7;
+  color: #f59e0b;
+  border: 1px solid #fcd34d;
+}
+
+.badge-status-processing {
+  background-color: #dbeafe;
+  color: #3b82f6;
+  border: 1px solid #93c5fd;
+}
+
+.badge-status-shipped {
+  background-color: #fef3c7;
+  color: #f59e0b;
+  border: 1px solid #fcd34d;
+}
+
+.badge-status-delivered {
+  background-color: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.badge-status-cancelled {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* === NÚT HÀNH ĐỘNG === */
+.btn-outline-info,
+.btn-outline-success,
+.btn-outline-danger {
+  border-radius: 8px;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-info:hover {
+  background-color: #e0f2fe;
+  border-color: #93c5fd;
+  color: #0ea5e9;
+}
+
+.btn-outline-success:hover {
+  background-color: #dcfce7;
+  border-color: #bbf7d0;
+  color: #166534;
+}
+
+.btn-outline-danger:hover {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+/* === PAGINATION === */
+.pagination .page-link {
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.7rem;
+  margin: 0 0.2rem;
+  color: #475569;
+  transition: all 0.2s ease;
+}
+
+.pagination .page-link:hover {
+  background-color: #f1f5f9;
+  color: #3b82f6;
+}
+
+.pagination .page-item.active .page-link {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  box-shadow: 0 2px 6px rgba(37, 117, 252, 0.3);
+}
+
+/* === FOOTER CARD === */
+.card-footer {
+  background-color: #fafbff;
+  border-top: 1px solid #eef2ff;
+  border-radius: 0 0 16px 16px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .table-responsive {
+    font-size: 0.9rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.8rem 0.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+}

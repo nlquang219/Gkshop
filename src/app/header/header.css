@@ -1,0 +1,285 @@
+/* Tổng thể navbar */
+.navbar {
+  background: linear-gradient(90deg, #001f4d, #003580);
+  padding: 12px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+
+/* Logo */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+.brand-text {
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+/* Menu */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar-nav .nav-link {
+  color: #f1f1f1;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  position: relative;
+  transition: 0.25s ease;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffcc00;
+}
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #ffcc00;
+  transition: width 0.3s ease;
+}
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Khu vực phải */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Ô tìm kiếm */
+.search-bar {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  width: 180px;
+  font-size: 14px;
+}
+.search-bar button {
+  background: #ffcc00;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.search-bar button:hover {
+  background: #ffc107;
+}
+
+/* Nút icon (giỏ hàng, user...) */
+.icon-btn {
+  color: #fff;
+  font-size: 20px;
+  position: relative;
+  transition: 0.25s ease;
+}
+.icon-btn:hover {
+  color: #ffcc00;
+}
+
+/* Nút login */
+.btn-login {
+  background: #ffcc00;
+  color: #001f4d;
+  padding: 7px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-login:hover {
+  background: #ffd633;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .navbar-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .navbar-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .search-bar input {
+    width: 150px;
+  }
+}/* ================= NAVBAR ================= */
+
+.navbar {
+  background: linear-gradient(90deg, #003580, #0066cc);
+  padding: 12px 40px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.navbar-brand img.logo {
+  height: 50px;
+  transition: transform 0.25s ease;
+}
+.navbar-brand img.logo:hover {
+  transform: scale(1.08);
+}
+
+/* Menu */
+.navbar-nav .nav-link {
+  color: #f1f1f1;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  position: relative;
+  padding-bottom: 4px;
+  transition:all 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffdd33;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #ffdd33;
+  transition: width 0.3s ease;
+}
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Search bar */
+form.d-flex input {
+  border-radius: 6px 0 0 6px;
+  border: none;
+  padding: 8px 12px;
+  outline: none;
+}
+form.d-flex button {
+  border-radius: 0 6px 6px 0;
+  border: none;
+  background: #ffdd33;
+  font-weight: 600;
+  transition: 0.25s;
+}
+form.d-flex button:hover {
+  background: #ffe066;
+}
+
+/* Dropdown user */
+.nav-item.dropdown .nav-link {
+  color: #f1f1f1!important;
+}
+.nav-item.dropdown .dropdown-menu {
+  border-radius: 8px;
+  padding: 8px 0;
+  animation: dropdownFade 0.25s ease;
+}
+.dropdown-menu .dropdown-item:hover {
+  background: #f6f6f6;
+}
+
+/* Cart icon */
+.nav-link i {
+  font-size: 20px;
+  transition: color 0.25s;
+}
+.nav-link:hover i {
+  color: #ffdd33;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 14px;
+  }
+  form.d-flex input {
+    width: 160px;
+  }
+}
+
+@keyframes dropdownFade {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Fix search bar không bị xuống dòng */
+form.d-flex {
+  white-space: nowrap;
+}
+
+form.d-flex input {
+  min-width: 180px;
+}
+
+@media (max-width: 992px) {
+  form.d-flex {
+    width: 100%;
+  }
+  form.d-flex input {
+    width: 100%;
+    min-width: auto;
+    flex: 1;
+  }
+}
